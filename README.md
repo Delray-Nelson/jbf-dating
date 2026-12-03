@@ -1,3 +1,4 @@
 # JBF Dating
 
-Banter-first matching and evaluation service.
+Banter-first matching and two-tier humor/lore evaluation service.
+Includes structured banter threads and match state models.
