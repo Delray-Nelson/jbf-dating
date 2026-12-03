@@ -1,0 +1,6 @@
+# Default owner for JBF Dating changes
+* @Delray-Nelson
+
+# Security and redaction guardrails
+/src/jbf_dating/redactor.py @Delray-Nelson
+/tests/test_redactor.py @Delray-Nelson
