@@ -1,3 +1,3 @@
 # JBF Dating
 
-Banter-first matching and evaluation service.
+Banter-first matching and fail-closed payload redaction before external calls.
