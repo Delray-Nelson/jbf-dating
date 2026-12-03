@@ -1,6 +1,6 @@
 """Fail-closed redaction helpers for JBF Dating."""
 
-SENSITIVE_KEYS = ("password", "secret", "token", "api_key", "ssn", "email", "phone")
+SENSITIVE_KEYS = ("password", "secret", "token", "api_key", "ssn", "email", "phone", "authorization", "session")
 
 
 class RedactionError(ValueError):
